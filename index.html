@@ -147,6 +147,16 @@ section { padding: 84px 0; }
 .price-link-wrap { text-align: center; padding: 0 28px 12px; }
 .price-link { display: inline-block; font-size: 13.5px; color: var(--text-soft); border-bottom: 1px dashed var(--text-soft); padding-bottom: 2px; }
 .price-link:hover { color: var(--ink-navy); border-color: var(--ink-navy); }
+.sample-box, .review-box { max-width: 560px; margin: 0 auto; background: var(--paper-card); border: 1px solid var(--hairline); border-radius: 18px; padding: 28px 22px; text-align: center; }
+.sample-box p, .review-box p { font-size: 15px; color: var(--text-soft); line-height: 1.9; margin-bottom: 16px; }
+.sample-list { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+.sample-btn { display: block; width: 100%; max-width: 360px; box-sizing: border-box; background: linear-gradient(135deg, var(--ink-navy), var(--seal-red)); color: #fff; font-weight: 700; font-size: 16px; padding: 14px 20px; border-radius: 999px; text-decoration: none; }
+.sample-note { font-size: 12.5px; color: var(--text-soft); margin-top: 14px; }
+.review-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 8px; }
+.review-links a { font-size: 14px; color: var(--ink-navy); border: 1px solid var(--ink-navy); border-radius: 999px; padding: 8px 16px; text-decoration: none; }
+.review-box .review-event { font-size: 17px; color: var(--seal-red); margin: 18px 0 14px; }
+.review-steps { text-align: left; max-width: 380px; margin: 0 auto 20px; padding-left: 22px; font-size: 14.5px; line-height: 1.9; color: var(--text-main); }
+.review-steps li { margin-bottom: 10px; }
 
 /* ---------- Final CTA ---------- */
 .final-cta { text-align: center; background: var(--paper-card); border-top: 1px solid var(--hairline); }
@@ -407,6 +417,45 @@ body, body * { font-family: 'Gowun Batang', 'Noto Serif KR', serif !important; }
       <div class="trust-item">
         <h4>1:1 고민 상담까지</h4>
         <p>신청할 때 남겨주신 고민에 맞춰서, 언제쯤 풀리는지랑 뭘 하면 좋은지 같이 짚어드려요.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sample" id="sample">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>샘플 감명서 미리보기</h2>
+    </div>
+    <div class="sample-box">
+      <p>실제 감명서가 어떤 모습인지 궁금하시죠?<br>가상의 인물로 만든 샘플을 열어보세요.</p>
+      <div class="sample-list">
+        <a class="sample-btn" href="sample-1-1%28%EA%B0%80%EC%83%81%29.pdf" target="_blank" rel="noopener">📖 사주팔자 총운세 (서윤 · 28세 여성)</a>
+        <a class="sample-btn" href="sample-2-2%28%EA%B0%80%EC%83%81%29.pdf" target="_blank" rel="noopener">💘 연애운 (하은 · 28세 여성)</a>
+        <a class="sample-btn" href="sample-3-1%28%EA%B0%80%EC%83%81%29.pdf" target="_blank" rel="noopener">💞 결혼·궁합 (도현 · 지우)</a>
+      </div>
+      <p class="sample-note">※ 샘플은 가상의 인물과 사주로 만든 예시이며, 실제 손님의 정보가 아닙니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="review" id="review">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>이용 후기</h2>
+    </div>
+    <div class="review-box">
+      <p>정직하게 말씀드려요.<br>아직 공개할 후기가 많지 않아서, 소중한 첫 후기를 기다리고 있어요.</p>
+      <p class="review-event"><b>🎁 이용 후기를 남겨주시면<br>5,500원 쿠폰을 드려요!</b></p>
+      <ol class="review-steps">
+        <li>카카오톡 채널(사주박사)로 후기를 보내 주세요.<br>네이버 블로그·카페에 남기셔도 됩니다.</li>
+        <li>남기신 뒤 카톡으로 <b>"후기 남겼어요"</b>라고 알려 주세요.<br>쿠폰 번호를 보내 드려요.</li>
+        <li>다음 신청 때 신청서의 <b>쿠폰 번호 칸</b>에 넣으면<br>5,500원이 바로 할인돼요.</li>
+      </ol>
+      <div class="review-links">
+        <a href="https://pf.kakao.com/_xexizSX" target="_blank" rel="noopener">카카오톡으로 남기기</a>
+        <a href="https://blog.naver.com/4ju8ja6727" target="_blank" rel="noopener">네이버 블로그</a>
+        <a href="https://cafe.naver.com/bluegrayv5i31" target="_blank" rel="noopener">네이버 카페</a>
       </div>
     </div>
   </div>
