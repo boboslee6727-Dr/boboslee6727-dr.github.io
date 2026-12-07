@@ -133,6 +133,16 @@ section { padding: 84px 0; }
 .price-fold[open] > summary::after { content: " ▲"; }
 .price-fold[open] > summary .fold-open { display: none; }
 .price-fold:not([open]) > summary .fold-close { display: none; }
+.price-fold:not([open]) > summary .fold-close { display: none; }
+.product-row { padding: 9px 2px !important; }
+.product-row .name small { display: block; margin-top: 1px; font-size: 12px; line-height: 1.4; color: var(--text-soft); font-weight: 400; }
+.product-row .price { align-self: center; }
+.cat-fold { border: 1px solid var(--hairline); border-radius: 14px; background: #fff; margin-bottom: 10px; overflow: hidden; }
+.cat-fold > summary { list-style: none; cursor: pointer; padding: 14px 16px; font-weight: 700; font-size: 16px; color: var(--ink-navy); display: flex; justify-content: space-between; align-items: center; }
+.cat-fold > summary::-webkit-details-marker { display: none; }
+.cat-fold > summary::after { content: "▼"; font-size: 12px; color: var(--text-soft); }
+.cat-fold[open] > summary::after { content: "▲"; }
+.cat-fold .cat-body { padding: 0 16px 6px; }
 
 /* ---------- Process ---------- */
 .process { background: radial-gradient(120% 140% at 50% 0%, #2B1F6B 0%, var(--night) 60%, var(--night-deep) 100%); color: #fff; }
@@ -324,7 +334,7 @@ body, body * { font-family: 'Gowun Batang', 'Noto Serif KR', serif !important; }
   </div>
 </section>
 
-<section class="products" id="products">
+<section class="products-old" style="display:none">
   <div class="wrap">
     <div class="section-head">
       <h2>어떤 게 궁금하세요?</h2>
@@ -472,9 +482,55 @@ body, body * { font-family: 'Gowun Batang', 'Noto Serif KR', serif !important; }
   </div>
 </section>
 
-<div class="price-link-wrap">
-  <a class="price-link" href="#products">💰 정가 복비가 궁금하다면 여기서 확인하세요</a>
-</div>
+<section class="products" id="products">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>어떤 게 궁금하세요?</h2>
+      <p>필요한 풀이만 골라 보세요. 줄 그은 금액이 정가, 빨간 금액이 지금 특가예요.</p>
+    </div>
+
+    <details class="cat-fold" open>
+      <summary>1. 내 사주 풀이</summary>
+      <div class="cat-body">
+        <div class="product-row"><span class="name">사주 및 운세<small>타고난 성격·재물·직업·연애와 평생 흐름</small></span><span class="price"><span class="was">44,000원</span><span class="now">22,000원</span></span></div>
+        <div class="product-row"><span class="name">올해 운세<small>올해(연말에는 새해) 한 해의 흐름</small></span><span class="price"><span class="was">22,000원</span><span class="now">11,000원</span></span></div>
+        <div class="product-row"><span class="name">이번 달 운세<small>이번 달에 좋은 때와 조심할 때</small></span><span class="price"><span class="was">11,000원</span><span class="now">5,500원</span></span></div>
+        <div class="product-row"><span class="name">주간/일 운세<small>이번 주와 오늘의 흐름</small></span><span class="price"><span class="was">11,000원</span><span class="now">5,500원</span></span></div>
+      </div>
+    </details>
+
+    <details class="cat-fold">
+      <summary>2. 테마별 상담</summary>
+      <div class="cat-body">
+        <div class="product-row"><span class="name">재물운<small>돈이 들어오고 나가는 흐름과 모으는 때</small></span><span class="price"><span class="was">22,000원</span><span class="now">11,000원</span></span></div>
+        <div class="product-row"><span class="name">연애운<small>인연이 오는 때와 어울리는 사람</small></span><span class="price"><span class="was">22,000원</span><span class="now">11,000원</span></span></div>
+        <div class="product-row"><span class="name">진학운<small>공부운과 시험·진학에 좋은 때</small></span><span class="price"><span class="was">22,000원</span><span class="now">11,000원</span></span></div>
+        <div class="product-row"><span class="name">직업운<small>맞는 일과 이직·승진의 때</small></span><span class="price"><span class="was">22,000원</span><span class="now">11,000원</span></span></div>
+        <div class="product-row"><span class="name">건강운<small>약한 곳과 조심할 때</small></span><span class="price"><span class="was">11,000원</span><span class="now">5,500원</span></span></div>
+        <div class="product-row"><span class="name">이사 택일<small>이사하기 좋은 날 고르기</small></span><span class="price"><span class="was">11,000원</span><span class="now">5,500원</span></span></div>
+        <div class="product-row"><span class="name">개업 택일<small>개업하기 좋은 날 고르기</small></span><span class="price"><span class="was">11,000원</span><span class="now">5,500원</span></span></div>
+      </div>
+    </details>
+
+    <details class="cat-fold">
+      <summary>3. 커플·가족</summary>
+      <div class="cat-body">
+        <div class="product-row"><span class="name">결혼·재혼운 (궁합)<small>두 사람의 사주가 맞는 정도와 앞날</small></span><span class="price"><span class="was">44,000원</span><span class="now">22,000원</span></span></div>
+        <div class="product-row"><span class="name">결혼 택일<small>결혼하기 좋은 날 고르기</small></span><span class="price"><span class="was">22,000원</span><span class="now">11,000원</span></span></div>
+        <div class="product-row"><span class="name">출산 택일<small>아기가 태어나기 좋은 날 고르기</small></span><span class="price"><span class="was">66,000원</span><span class="now">33,000원</span></span></div>
+      </div>
+    </details>
+
+    <details class="cat-fold">
+      <summary>4. 이름</summary>
+      <div class="cat-body">
+        <div class="product-row"><span class="name">이름 풀이<small>지금 이름이 내 사주에 맞는지</small></span><span class="price"><span class="was">36,000원</span><span class="now">18,000원</span></span></div>
+        <div class="product-row"><span class="name">이름 바꾸기<small>내 사주에 맞는 새 이름 제안</small></span><span class="price"><span class="was">88,000원</span><span class="now">44,000원</span></span></div>
+        <div class="product-row"><span class="name">신생아 이름 짓기<small>아기 사주에 맞는 이름 제안</small></span><span class="price"><span class="was">110,000원</span><span class="now">55,000원</span></span></div>
+      </div>
+    </details>
+  </div>
+</section>
 
 <section class="final-cta">
   <div class="wrap">
