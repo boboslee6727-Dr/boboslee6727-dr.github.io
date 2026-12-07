@@ -172,7 +172,7 @@ section { padding: 84px 0; }
 
 /* ---------- Channels ---------- */
 .channels { background: var(--paper-card); border-top: 1px solid var(--hairline); }
-.channel-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; max-width: 640px; margin: 0 auto; }
+.channel-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; max-width: 420px; margin: 0 auto; }
 .channel-card { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 22px 10px; border-radius: 16px; border: 1px solid var(--hairline); background: #fff; transition: 0.15s; }
 .channel-card:hover { transform: translateY(-3px); box-shadow: 0 12px 24px -14px rgba(108,77,255,0.35); }
 .channel-icon { width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'GmarketSans', 'Pretendard', sans-serif; font-weight: 700; font-size: 18px; color: #fff; }
@@ -487,27 +487,19 @@ body, body * { font-family: 'Gowun Batang', 'Noto Serif KR', serif !important; }
 <section class="channels">
   <div class="wrap">
     <div class="section-head" style="text-align:center; margin: 0 auto 32px;">
-      <h2 style="font-size:22px;">다른 채널에서도 만나요</h2>
-      <p>후기랑 소소한 사주 이야기는 여기서 더 자주 올려드려요.</p>
+      <h2 style="font-size:22px;">다른 채널에서 만나요</h2>
+      <p>소소한 사주 이야기는 여기서 더 자주 올려요.</p>
     </div>
     <div class="channel-grid">
       <a class="channel-card kakao" href="https://pf.kakao.com/_xexizSX" target="_blank" rel="noopener">
-        <span class="channel-icon">💬</span>
+        <span class="channel-icon" style="font-size:14px;">+Ch</span>
         <span class="channel-name">카카오 채널 [사주박사]</span>
       </a>
       <a class="channel-card naver" href="https://blog.naver.com/4ju8ja6727" target="_blank" rel="noopener">
         <span class="channel-icon">N</span>
         <span class="channel-name">네이버 블로그 [사주박사]</span>
       </a>
-      <a class="channel-card naver" href="https://cafe.naver.com/bluegrayv5i31" target="_blank" rel="noopener">
-        <span class="channel-icon">N</span>
-        <span class="channel-name">네이버 카페 [사주박사]</span>
-      </a>
-      <a class="channel-card daum" href="https://cafe.daum.net/bobobs6727" target="_blank" rel="noopener">
-        <span class="channel-icon">D</span>
-        <span class="channel-name">다음 카페 [초연사주박사]</span>
-      </a>
-    </div>
+      </div>
   </div>
 </section>
 
