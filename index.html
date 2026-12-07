@@ -154,6 +154,11 @@ section { padding: 84px 0; }
 .step .n { font-family: 'GmarketSans', 'Pretendard', sans-serif; font-size: 16px; color: var(--night); background: var(--gold); width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .step h4 { font-size: 16px; font-weight: 700; color: #ffffff; margin: 0; }
 .step p { font-size: 14px; color: #ffffff; line-height: 1.5; opacity: 0.95; }
+.steps { grid-template-columns: 1fr !important; gap: 0 !important; max-width: 520px; margin: 0 auto; }
+.step { padding-bottom: 18px; }
+.step:not(:last-child)::before { content: ""; position: absolute; left: 16px; top: 38px; bottom: 2px; width: 2px; background: rgba(255,255,255,0.25); }
+.step-header { margin-bottom: 4px !important; }
+.step p { padding-left: 44px; }
 
 /* ---------- Trust ---------- */
 .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
@@ -384,38 +389,38 @@ body, body * { font-family: 'Gowun Batang', 'Noto Serif KR', serif !important; }
 
 <section class="process" id="process">
   <div class="wrap">
-    <div class="section-head">
-      <h2>이용 방법 궁금하시죠</h2>
-      <p>신청부터 감명서 받기까지, 딱 네 단계면 끝나요.</p>
+    <div class="section-head" style="text-align:center;">
+      <h2>이용 방법, 아주 쉬워요</h2>
+      <p>채널 추가부터 후기까지, 일곱 걸음이면 끝나요.</p>
     </div>
     <div class="steps">
       <div class="step">
-        <div class="step-header">
-          <div class="n">1</div>
-          <h4>신청서 쓰기</h4>
-        </div>
-        <p>생년월일이랑 궁금한 거 간단히 남겨주세요.</p>
+        <div class="step-header"><div class="n">1</div><h4>채널 추가</h4></div>
+        <p>카톡에서 '사주박사'를 추가하면 5,500원 쿠폰을 받을 수 있어요.</p>
       </div>
       <div class="step">
-        <div class="step-header">
-          <div class="n">2</div>
-          <h4>입금 확인</h4>
-        </div>
-        <p>안내된 계좌로 복비 넣어주시면 바로 분석 시작돼요.</p>
+        <div class="step-header"><div class="n">2</div><h4>무료 사주보기</h4></div>
+        <p>생년월일시만 넣으면 내 사주를 바로 풀어 드려요.</p>
       </div>
       <div class="step">
-        <div class="step-header">
-          <div class="n">3</div>
-          <h4>정밀 감명</h4>
-        </div>
-        <p>전통 명리랑 시공명리를 같이 반영해서 써 드려요.</p>
+        <div class="step-header"><div class="n">3</div><h4>신청서 쓰기</h4></div>
+        <p>궁금한 풀이를 고르고, 쿠폰이 있으면 번호를 넣어 주세요.</p>
       </div>
       <div class="step">
-        <div class="step-header">
-          <div class="n">4</div>
-          <h4>감명서 받기</h4>
-        </div>
-        <p>완성된 감명서, 문자로 바로 받아보실 수 있어요.</p>
+        <div class="step-header"><div class="n">4</div><h4>입금 확인</h4></div>
+        <p>안내된 계좌로 복비를 넣어 주시면 바로 시작해요.</p>
+      </div>
+      <div class="step">
+        <div class="step-header"><div class="n">5</div><h4>정밀 풀이</h4></div>
+        <p>전통 명리와 시공명리를 함께 반영해서 써 드려요.</p>
+      </div>
+      <div class="step">
+        <div class="step-header"><div class="n">6</div><h4>풀이서 받기</h4></div>
+        <p>완성된 풀이서를 문자로 보내 드려요.</p>
+      </div>
+      <div class="step">
+        <div class="step-header"><div class="n">7</div><h4>후기 남기기</h4></div>
+        <p>후기를 남겨 주시면 다음에 쓸 5,500원 쿠폰을 드려요.</p>
       </div>
     </div>
   </div>
