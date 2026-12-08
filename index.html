@@ -147,6 +147,24 @@ header .brand { color: #2A1B6B !important; font-weight: 800 !important; }
 .about .compare3 .c3-col.accent .c3-num-lg, .about .compare3 .c3-col.accent .c3-head { color: #fff !important; }
 .about .compare3 .c3-foot { color: #fff !important; border-top-color: rgba(255,255,255,0.28) !important; }
 .about .compare3 .c3-foot b { color: #FFC24B !important; }
+.process, .trust, .products, .final-cta, .channels { background: #2A1B5E !important; border: none !important; color: #fff; }
+.sample { background: #34256B !important; }
+.review { background: #3D2D78 !important; }
+.process .section-head h2, .trust .section-head h2, .sample .section-head h2, .review .section-head h2, .products .section-head h2, .final-cta h2, .channels .section-head h2 { color: #FFC24B !important; font-weight: 800 !important; }
+.process .section-head p, .products .section-head p, .channels .section-head p, .final-cta p { color: #fff !important; }
+.trust-item, .sample-box, .review-box, .cat-fold, .channel-card { background: rgba(255,255,255,0.08) !important; border-color: rgba(255,255,255,0.2) !important; box-shadow: none !important; }
+.trust-item h4 { color: #FFC24B !important; }
+.trust-item p, .sample-box p, .review-box p, .review-steps { color: #fff !important; }
+.sample-note { color: #C7C2ED !important; }
+.review-box .review-event, .review-box .review-event b { color: #FFC24B !important; }
+.cat-fold > summary { color: #fff !important; }
+.cat-fold > summary::after { color: #C7C2ED !important; }
+.product-row { border-bottom-color: rgba(255,255,255,0.18) !important; }
+.product-row .name { color: #fff !important; }
+.product-row .name small { display: none !important; }
+.product-row .price .was { color: #B8B2DC !important; }
+.product-row .price .now { color: #FFC24B !important; }
+.channel-name { color: #fff !important; }
 .compare3 { margin: 0 auto 18px !important; padding: 16px 14px 14px !important; }
 .c3-note { margin-bottom: 8px !important; }
 .c3-foot { margin-top: 10px !important; padding-top: 10px !important; }
@@ -589,17 +607,17 @@ body, body * { font-family: 'Gowun Batang', 'Noto Serif KR', serif !important; }
     </div>
 
     <details class="cat-fold" open>
-      <summary>1. 내 사주 풀이</summary>
+      <summary>1. 사주팔자와 운세 풀이</summary>
       <div class="cat-body">
-        <div class="product-row"><span class="name">사주 및 운세<small>타고난 성격·재물·직업·연애와 평생 흐름</small></span><span class="price"><span class="was">44,000원</span><span class="now">22,000원</span></span></div>
-        <div class="product-row"><span class="name">올해 운세<small>올해(연말에는 새해) 한 해의 흐름</small></span><span class="price"><span class="was">22,000원</span><span class="now">11,000원</span></span></div>
+        <div class="product-row"><span class="name">사주와 운세<small>타고난 성격·재물·직업·연애와 평생 흐름</small></span><span class="price"><span class="was">44,000원</span><span class="now">22,000원</span></span></div>
+        <div class="product-row"><span class="name">올해(신년) 운세<small>올해(연말에는 새해) 한 해의 흐름</small></span><span class="price"><span class="was">22,000원</span><span class="now">11,000원</span></span></div>
         <div class="product-row"><span class="name">이번 달 운세<small>이번 달에 좋은 때와 조심할 때</small></span><span class="price"><span class="was">11,000원</span><span class="now">5,500원</span></span></div>
         <div class="product-row"><span class="name">주간/일 운세<small>이번 주와 오늘의 흐름</small></span><span class="price"><span class="was">11,000원</span><span class="now">5,500원</span></span></div>
       </div>
     </details>
 
     <details class="cat-fold">
-      <summary>2. 테마별 상담</summary>
+      <summary>2. 테마별 특성화 풀이</summary>
       <div class="cat-body">
         <div class="product-row"><span class="name">재물운<small>돈이 들어오고 나가는 흐름과 모으는 때</small></span><span class="price"><span class="was">22,000원</span><span class="now">11,000원</span></span></div>
         <div class="product-row"><span class="name">연애운<small>인연이 오는 때와 어울리는 사람</small></span><span class="price"><span class="was">22,000원</span><span class="now">11,000원</span></span></div>
@@ -612,7 +630,7 @@ body, body * { font-family: 'Gowun Batang', 'Noto Serif KR', serif !important; }
     </details>
 
     <details class="cat-fold">
-      <summary>3. 커플·가족</summary>
+      <summary>3. 결혼·재혼운 (궁합) 풀이</summary>
       <div class="cat-body">
         <div class="product-row"><span class="name">결혼·재혼운 (궁합)<small>두 사람의 사주가 맞는 정도와 앞날</small></span><span class="price"><span class="was">44,000원</span><span class="now">22,000원</span></span></div>
         <div class="product-row"><span class="name">결혼 택일<small>결혼하기 좋은 날 고르기</small></span><span class="price"><span class="was">22,000원</span><span class="now">11,000원</span></span></div>
@@ -621,7 +639,7 @@ body, body * { font-family: 'Gowun Batang', 'Noto Serif KR', serif !important; }
     </details>
 
     <details class="cat-fold">
-      <summary>4. 이름</summary>
+      <summary>4. 이름 풀이 및 짓기</summary>
       <div class="cat-body">
         <div class="product-row"><span class="name">이름 풀이<small>지금 이름이 내 사주에 맞는지</small></span><span class="price"><span class="was">36,000원</span><span class="now">18,000원</span></span></div>
         <div class="product-row"><span class="name">이름 바꾸기<small>내 사주에 맞는 새 이름 제안</small></span><span class="price"><span class="was">88,000원</span><span class="now">44,000원</span></span></div>
@@ -633,8 +651,8 @@ body, body * { font-family: 'Gowun Batang', 'Noto Serif KR', serif !important; }
 
 <section class="final-cta">
   <div class="wrap">
-    <h2 class="serif">지금 내 사주, 한번 제대로 들여다볼래요?</h2>
-    <p>신청서 작성은 3분이면 끝나요.</p>
+    <h2 class="serif">내 사주, 지금 한번 풀어 볼까요?</h2>
+    <p>신청서 작성은 약 1분이면 끝나요.</p>
     <a class="btn-primary" href="https://choyeon-spacetime.streamlit.app/?mode=order">사주 보러 가기</a>
   </div>
 </section>
@@ -648,11 +666,11 @@ body, body * { font-family: 'Gowun Batang', 'Noto Serif KR', serif !important; }
     <div class="channel-grid">
       <a class="channel-card kakao" href="https://pf.kakao.com/_xexizSX" target="_blank" rel="noopener">
         <span class="channel-icon" style="font-size:14px;">+Ch</span>
-        <span class="channel-name">카카오 채널 [사주박사]</span>
+        <span class="channel-name">카카오 채널<br>[사주박사]</span>
       </a>
       <a class="channel-card naver" href="https://blog.naver.com/4ju8ja6727" target="_blank" rel="noopener">
-        <span class="channel-icon">N</span>
-        <span class="channel-name">네이버 블로그 [사주박사]</span>
+        <span class="channel-icon" style="font-size:26px;">b</span>
+        <span class="channel-name">네이버 블로그<br>[사주박사]</span>
       </a>
       </div>
   </div>
