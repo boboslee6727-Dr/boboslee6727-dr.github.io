@@ -122,6 +122,31 @@ header .brand { color: #2A1B6B !important; font-weight: 800 !important; }
 .about .c3-foot { border-top-color: rgba(255,255,255,0.18) !important; }
 .about .c3-row .c3-col.accent .c3-num-lg, .about .c3-foot b { color: #FFC24B !important; }
 .about .c3-col.accent { background: rgba(255,194,75,0.12) !important; }
+.about .section-head { margin-top: 26px !important; }
+.about .wrap > .section-head:first-child { margin-top: 0 !important; }
+.sj-box { display: grid; grid-template-columns: repeat(4, 1fr); max-width: 860px; margin: 0 auto 22px; border: 1px solid #E6E1FA; border-radius: 20px; overflow: hidden; background: #fff; }
+.sj-col { text-align: center; border-left: 1px solid rgba(255,255,255,0.35); }
+.sj-col:first-child { border-left: none; }
+.sj-hd { font-size: 17px; font-weight: 900; color: #fff; padding: 10px 0 9px; background: linear-gradient(160deg, #4A2FD1 0%, #6C4DFF 50%, #8E7BFF 100%); }
+.sj-g { padding: 9px 0 7px; border-bottom: 1px solid rgba(255,255,255,0.35); }
+.sj-g b { display: block; font-size: 28px; line-height: 1.1; font-weight: 900; }
+.sj-g i { display: block; font-style: normal; font-size: 11.5px; margin-top: 1px; }
+.sj-ds { font-size: 12px; font-weight: 800; color: #3A2A00; background: #FEE500; padding: 9px 0 10px; white-space: nowrap; }
+.sj-lg { grid-column: 1 / -1; background: #fff; padding: 8px 4px 9px; font-size: 11.5px; font-weight: 800; text-align: center; white-space: nowrap; }
+.sj-m { background: #2E7D32; color: #fff; }
+.sj-f { background: #C62828; color: #fff; }
+.sj-e { background: #F9A825; color: #000; }
+.sj-g2 { background: #9E9E9E; color: #fff; }
+.sj-w { background: #212121; color: #fff; }
+.about .compare3 { background: linear-gradient(160deg, #4A2FD1 0%, #6C4DFF 50%, #8E7BFF 100%) !important; border: none !important; }
+.about .compare3 .c3-note { color: #FFC24B !important; font-size: 15px !important; font-weight: 900 !important; }
+.about .compare3 .c3-head { color: #fff !important; font-weight: 800 !important; margin-bottom: 0 !important; }
+.about .compare3 .c3-row .c3-num-lg { color: #fff !important; line-height: 1.1 !important; padding: 2px 0 !important; }
+.about .compare3 .c3-col { border-color: rgba(255,255,255,0.28) !important; }
+.about .compare3 .c3-col.accent { background: #FF5E7E !important; }
+.about .compare3 .c3-col.accent .c3-num-lg, .about .compare3 .c3-col.accent .c3-head { color: #fff !important; }
+.about .compare3 .c3-foot { color: #fff !important; border-top-color: rgba(255,255,255,0.28) !important; }
+.about .compare3 .c3-foot b { color: #FFC24B !important; }
 .compare3 { margin: 0 auto 18px !important; padding: 16px 14px 14px !important; }
 .c3-note { margin-bottom: 8px !important; }
 .c3-foot { margin-top: 10px !important; padding-top: 10px !important; }
@@ -361,26 +386,26 @@ body, body * { font-family: 'Gowun Batang', 'Noto Serif KR', serif !important; }
 </section>
 
 <section class="about" id="about">
-    <div class="about-copy">
-      <p class="about-sub">먼저, 사주팔자란?</p>
-      <p>태어난 년·월·일·시, 네 기둥에 글자가 두 개씩 있어서 여덟 글자, 그래서 사주팔자예요. 네 기둥은 각각 이런 것을 보여 줘요.</p>
-    </div>
-
-    <div class="pillars">
-      <div class="pillar"><div class="hanja">時</div><div class="kr">태어난 시간</div><div class="desc">말년·자녀운</div></div>
-      <div class="pillar"><div class="hanja">日</div><div class="kr">태어난 날</div><div class="desc">나·배우자운</div></div>
-      <div class="pillar"><div class="hanja">月</div><div class="kr">태어난 달</div><div class="desc">사회·부모운</div></div>
-      <div class="pillar"><div class="hanja">年</div><div class="kr">태어난 해</div><div class="desc">뿌리·조상운</div></div>
-    </div>
-
   <div class="wrap">
     <div class="section-head">
+      <h2>먼저, 사주팔자란?</h2>
+      <p style="font-size: 14px !important; white-space: normal !important;">태어난 년·월·일·시, 네 기둥에 글자가 두 개씩 있어서 여덟 글자, 그래서 사주팔자예요.<br>아래는 사주팔자의 모양이고, 각 기둥으로 이런 것들을 알 수 있어요.</p>
+    </div>
+
+    <div class="sj-box">
+      <div class="sj-col"><div class="sj-hd">시주</div><div class="sj-g sj-w"><b>壬</b><i>임</i></div><div class="sj-g sj-f"><b>午</b><i>오</i></div><div class="sj-ds">말년·자녀운</div></div>
+      <div class="sj-col"><div class="sj-hd">일주</div><div class="sj-g sj-m"><b>乙</b><i>을</i></div><div class="sj-g sj-e"><b>未</b><i>미</i></div><div class="sj-ds">나·배우자운</div></div>
+      <div class="sj-col"><div class="sj-hd">월주</div><div class="sj-g sj-f"><b>丁</b><i>정</i></div><div class="sj-g sj-w"><b>亥</b><i>해</i></div><div class="sj-ds">사회·부모운</div></div>
+      <div class="sj-col"><div class="sj-hd">년주</div><div class="sj-g sj-g2"><b>庚</b><i>경</i></div><div class="sj-g sj-e"><b>辰</b><i>진</i></div><div class="sj-ds">뿌리·조상운</div></div>
+      <div class="sj-lg"><span style="color:#2E7D32">초록=나무</span> · <span style="color:#C62828">빨강=불</span> · <span style="color:#E59A00">노랑=흙</span> · <span style="color:#8A8A8A">회색=쇠</span> · <span style="color:#212121">검정=물</span></div>
+    </div>
+
+    <div class="section-head">
       <h2>초연 시공명리학이란?</h2>
-      <p>같은 달에 태어나도, 5년마다 흐름은 달라요.</p>
     </div>
 
     <div class="about-copy">
-      <p>보통 사주는 태어난 달(월)을 12개로만 나누고, 60개의 태어난 날(일)과 조합하여 720가지로 나누어 풀이해요. 그런데 같은 인월(寅月)이어도 갑인·병인·무인·경인·임인월은 기운이 달라요.</p>
+      <p>보통 사주는 태어난 달(월)을 12개로만 나누고, 60개의 태어난 날(일)과 조합하여 720가지로 나누어 풀이해요. 그런데 <strong>같은 달에 태어나도, 5년마다 흐름은 달라요.</strong> 같은 인월(寅月)이어도 갑인(甲寅)·병인(丙寅)·무인(戊寅)·경인(庚寅)·임인(壬寅)월은 기운이 서로 다르거든요.</p>
       <p><strong>초연 시공명리학</strong>은 이 차이를 놓치지 않고, 5년마다 돌아오는 월(月) 60개와 일(日) 60개를 조합하여 <strong>3,600가지</strong>로 나눠 풀이해요. 즉, 전통 방식(720가지)보다 <strong>5배</strong>, 요즘 젊은이들에게 유행하는 MBTI(16가지)보다 <strong>225배</strong> 더 세밀해요.</p>
     </div>
 
